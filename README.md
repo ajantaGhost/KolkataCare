@@ -2,7 +2,6 @@
 
 
 ## Frontend Web project on NGO's Website
-![Colourful Music Concert Event YouTube Thumbnail](https://user-images.githubusercontent.com/112867859/228278415-d0726d65-6e1e-4237-b3d5-3ae2faeadaf3.png)
 
 
 
